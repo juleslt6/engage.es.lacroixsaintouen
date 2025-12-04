@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nom de la liste – Municipales</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; color: #222; }
+        header { background: #2c3e50; color: white; padding: 80px 20px; text-align: center; }
+        nav { position: sticky; top: 0; background: #ffffffee; padding: 10px 20px; display: flex; justify-content: center; gap: 20px; backdrop-filter: blur(6px); }
+        nav a { text-decoration: none; color: #333; font-weight: bold; }
+        section { max-width: 900px; margin: 60px auto; padding: 0 20px; }
+        h2 { color: #2c3e50; border-left: 5px solid #2c3e50; padding-left: 10px; }
+        .team, .news, .program { display: grid; gap: 20px; }
+        .team { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); text-align: center; }
+        .team img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+        .card { background: #f4f4f4; padding: 20px; border-radius: 8px; }
+        form input, form textarea { width: 100%; padding: 8px; margin: 8px 0; border-radius: 4px; border: 1px solid #999; }
+        form button { background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+        footer { text-align: center; padding: 20px; background: #2c3e50; color: white; margin-top: 40px; }
+        .citizen-box { border: 1px solid #aaa; padding: 15px; border-radius: 5px; background: #eef2f5; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#programme">Programme</a>
+    <a href="#equipe">Équipe</a>
+    <a href="#actu">Actualités</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header id="accueil">
+    <h1>Nom de la liste</h1>
+    <h3>Slogan de campagne ici</h3>
+</header>
+
+<section id="programme">
+    <h2>Notre programme</h2>
+    <div class="program">
+        <div class="card">
+            <h3>Cadre de vie</h3>
+            <p>Aires de jeux, forêt, mobilité douce, accessibilité, végétalisation…</p>
+        </div>
+        <div class="card">
+            <h3>Sécurité & Mobilité</h3>
+            <p>Plan trottoirs, stationnement, apaisement de la circulation…</p>
+        </div>
+        <div class="card">
+            <h3>Jeunesse & Solidarité</h3>
+            <p>Soutien aux associations, initiatives pour les jeunes et les aînés.</p>
+        </div>
+        <div class="card">
+            <h3>Écologie & Transition</h3>
+            <p>Gestion des déchets, éclairage intelligent, biodiversité…</p>
+        </div>
+    </div>
+</section>
+
+<section id="equipe">
+    <h2>L'équipe</h2>
+    <div class="team">
+        <div>
+            <img src="https://via.placeholder.com/120" alt="">
+            <h4>Nom Prénom</h4>
+            <p>Tête de liste</p>
+        </div>
+        <div>
+            <img src="https://via.placeholder.com/120" alt="">
+            <h4>Nom Prénom</h4>
+            <p>Colistier·ère</p>
+        </div>
+        <div>
+            <img src="https://via.placeholder.com/120" alt="">
+            <h4>Nom Prénom</h4>
+            <p>Colistier·ère</p>
+        </div>
+    </div>
+</section>
+
+<section id="actu">
+    <h2>Actualités</h2>
+    <div class="news">
+        <div class="card">
+            <h3>Réunion publique</h3>
+            <p>Date – Lieu – Thème</p>
+        </div>
+        <div class="card">
+            <h3>Nouveaux points du programme</h3>
+            <p>Mise en avant des propositions récentes.</p>
+        </div>
+    </div>
+</section>
+
+<section id="citoyenne">
+    <h2>Participation citoyenne</h2>
+    <div class="citizen-box">
+        <p>Laissez vos idées ou suggestions pour améliorer la ville :</p>
+        <form action="https://formsubmit.co/your-email" method="POST">
+            <input type="text" name="nom" placeholder="Votre nom">
+            <textarea name="idee" rows="4" placeholder="Votre proposition"></textarea>
+            <button>Envoyer</button>
+        </form>
+        <p style="font-size: 0.8em;">(Formulaire 100% gratuit, fonctionne via email.)</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <form action="https://formsubmit.co/your-email" method="POST">
+        <input type="email" name="email" placeholder="Votre email">
+        <textarea name="message" rows="5" placeholder="Votre message"></textarea>
+        <button>Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    © Nom de la liste – Municipales
+</footer>
+
+</body>
+</html>
