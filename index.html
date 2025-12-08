@@ -3,120 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nom de la liste – Municipales</title>
+    <title>ENGAGÉ·ES - La Croix-Saint-Ouen</title>
+
+    <!-- Police -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
     <style>
-        body { margin: 0; font-family: Arial, sans-serif; color: #222; }
-        header { background: #2c3e50; color: white; padding: 80px 20px; text-align: center; }
-        nav { position: sticky; top: 0; background: #ffffffee; padding: 10px 20px; display: flex; justify-content: center; gap: 20px; backdrop-filter: blur(6px); }
-        nav a { text-decoration: none; color: #333; font-weight: bold; }
-        section { max-width: 900px; margin: 60px auto; padding: 0 20px; }
-        h2 { color: #2c3e50; border-left: 5px solid #2c3e50; padding-left: 10px; }
-        .team, .news, .program { display: grid; gap: 20px; }
-        .team { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); text-align: center; }
-        .team img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
-        .card { background: #f4f4f4; padding: 20px; border-radius: 8px; }
-        form input, form textarea { width: 100%; padding: 8px; margin: 8px 0; border-radius: 4px; border: 1px solid #999; }
-        form button { background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
-        footer { text-align: center; padding: 20px; background: #2c3e50; color: white; margin-top: 40px; }
-        .citizen-box { border: 1px solid #aaa; padding: 15px; border-radius: 5px; background: #eef2f5; }
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #F4F7FA;
+            color: #2C3E50;
+        }
+
+        header {
+            background-color: #2C3E50;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .affiche {
+            width: 100%;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .presentation {
+            margin-top: 30px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .btn-form {
+            display: block;
+            text-align: center;
+            background-color: #2C3E50;
+            color: white;
+            padding: 15px 20px;
+            margin: 35px auto;
+            width: fit-content;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-form:hover {
+            background-color: #3F5870;
+        }
+
+        footer {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
 
-<nav>
-    <a href="#accueil">Accueil</a>
-    <a href="#programme">Programme</a>
-    <a href="#equipe">Équipe</a>
-    <a href="#actu">Actualités</a>
-    <a href="#contact">Contact</a>
-</nav>
-
-<header id="accueil">
-    <h1>Nom de la liste</h1>
-    <h3>Slogan de campagne ici</h3>
+<header>
+    <h1>ENGAGÉ·ES</h1>
 </header>
 
-<section id="programme">
-    <h2>Notre programme</h2>
-    <div class="program">
-        <div class="card">
-            <h3>Cadre de vie</h3>
-            <p>Aires de jeux, forêt, mobilité douce, accessibilité, végétalisation…</p>
-        </div>
-        <div class="card">
-            <h3>Sécurité & Mobilité</h3>
-            <p>Plan trottoirs, stationnement, apaisement de la circulation…</p>
-        </div>
-        <div class="card">
-            <h3>Jeunesse & Solidarité</h3>
-            <p>Soutien aux associations, initiatives pour les jeunes et les aînés.</p>
-        </div>
-        <div class="card">
-            <h3>Écologie & Transition</h3>
-            <p>Gestion des déchets, éclairage intelligent, biodiversité…</p>
-        </div>
-    </div>
-</section>
+<div class="container">
 
-<section id="equipe">
-    <h2>L'équipe</h2>
-    <div class="team">
-        <div>
-            <img src="https://via.placeholder.com/120" alt="">
-            <h4>Nom Prénom</h4>
-            <p>Tête de liste</p>
-        </div>
-        <div>
-            <img src="https://via.placeholder.com/120" alt="">
-            <h4>Nom Prénom</h4>
-            <p>Colistier·ère</p>
-        </div>
-        <div>
-            <img src="https://via.placeholder.com/120" alt="">
-            <h4>Nom Prénom</h4>
-            <p>Colistier·ère</p>
-        </div>
-    </div>
-</section>
+    <img src="affiche.jpg" alt="Affiche de campagne" class="affiche">
 
-<section id="actu">
-    <h2>Actualités</h2>
-    <div class="news">
-        <div class="card">
-            <h3>Réunion publique</h3>
-            <p>Date – Lieu – Thème</p>
-        </div>
-        <div class="card">
-            <h3>Nouveaux points du programme</h3>
-            <p>Mise en avant des propositions récentes.</p>
-        </div>
+    <div class="presentation">
+        <p>
+            <strong>Geoffroy Giraux<br>
+            51 ans, 2 enfants.</strong>
+        </p>
+        <p>
+            Avec une solide expertise reposant sur 25 ans d'activités au sein des collectivités territoriales et un mandat dans l'opposition municipale, je vous propose de découvrir notre projet <strong>"Engagé-es"</strong> qui vous replace au cœur des décisions communales.
+        </p>
+        <p>
+            Une équipe inédite, forte d'expériences variées, sans attaches politiques, à l'écoute des préoccupations de tous, sans compromission et sans fausses promesses. Nous mettons toutes nos compétences au service d'une gestion saine et transparente de la commune, respectueuse du bien-être et de la sécurité de chacun, pour que La Croix Saint Ouen soit chaleureuse et vivante.
+        </p>
+        <p>
+            C'est ça être <strong>"Engagé-es".</strong>
+        </p>
     </div>
-</section>
 
-<section id="citoyenne">
-    <h2>Participation citoyenne</h2>
-    <div class="citizen-box">
-        <p>Laissez vos idées ou suggestions pour améliorer la ville :</p>
-        <form action="https://formsubmit.co/your-email" method="POST">
-            <input type="text" name="nom" placeholder="Votre nom">
-            <textarea name="idee" rows="4" placeholder="Votre proposition"></textarea>
-            <button>Envoyer</button>
-        </form>
-        <p style="font-size: 0.8em;">(Formulaire 100% gratuit, fonctionne via email.)</p>
-    </div>
-</section>
+    <!-- BOUTON GOOGLE FORM : mets ton vrai lien à la place du # -->
+    <a href="#" target="_blank" class="btn-form">Participer – Proposer une idée</a>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <form action="https://formsubmit.co/your-email" method="POST">
-        <input type="email" name="email" placeholder="Votre email">
-        <textarea name="message" rows="5" placeholder="Votre message"></textarea>
-        <button>Envoyer</button>
-    </form>
-</section>
+</div>
 
 <footer>
-    © Nom de la liste – Municipales
+    <p>
+        <a href="#">https://www.instagram.com/engage.es.lacroixsaintouen?igsh=dnByb3p4bjE3Y3pz</a> |
+        <a href="#">https://www.facebook.com/share/1D7J2Rh92y/</a> |
+        <a href="mailto:https:engage.es.lacroixsaintouen@gmail.com">Nous contacter</a>
+    </p>
 </footer>
 
 </body>
